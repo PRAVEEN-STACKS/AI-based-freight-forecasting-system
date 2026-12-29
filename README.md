@@ -1,5 +1,3 @@
-# 🌊 Nayadhisha - A New direction
-
 > **Intelligent Freight Forecasting & Optimized Vessel Chartering Platform**  
 > Ministry of Steel 
 
